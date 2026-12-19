@@ -130,3 +130,7 @@ setopt HIST_FIND_NO_DUPS
 
 # enable fzf tools
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+
+# >>> Codex installer >>>
+export PATH="/home/rpoole/.local/bin:$PATH"
+# <<< Codex installer <<<
